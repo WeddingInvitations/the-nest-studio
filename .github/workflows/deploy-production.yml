@@ -1,0 +1,35 @@
+# main → PRODUCCIÓN (canal live en Firebase Hosting)
+# Solo se llega a main mediante PR desde develop (rama protegida).
+name: Deploy main (producción)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  id-token: write # necesario para Workload Identity Federation (sin claves)
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+      - name: Deploy to Firebase Hosting (live)
+        run: npx --yes firebase-tools@15.38.1 deploy --only hosting:web --project theneststudio --non-interactive

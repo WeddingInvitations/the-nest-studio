@@ -4,12 +4,15 @@ import { testimonials } from '../data/site';
 
 <section class="py-24">
   <div class="mx-auto max-w-6xl px-5">
-    <h2 class="text-center font-display text-4xl font-medium md:text-5xl">Lo que dicen de nosotros</h2>
+    <div class="text-center">
+      <span class="eyebrow">Opiniones</span>
+      <h2 class="mt-4 font-display text-4xl font-medium tracking-[-0.02em] md:text-5xl">Lo que dicen <em class="text-accent">de nosotras</em></h2>
+    </div>
     <div class="mt-14 grid gap-6 md:grid-cols-3">
       {testimonials.map((t) => (
-        <figure class="rounded-3xl bg-white/60 p-8 ring-1 ring-ink/5">
+        <figure class="rounded-[18px] border border-line bg-surface p-8">
           <blockquote class="font-display text-xl leading-snug italic">“{t.text}”</blockquote>
-          <figcaption class="mt-6 text-sm font-medium text-clay">{t.name}</figcaption>
+          <figcaption class="mt-6 text-[0.7rem] font-bold tracking-[0.19em] text-accent uppercase">{t.name}</figcaption>
         </figure>
       ))}
     </div>

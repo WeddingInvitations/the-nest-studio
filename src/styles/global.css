@@ -1,15 +1,21 @@
 @import "tailwindcss";
 
+/* Paleta y tipografías compartidas con la web de reservas (the-nest-reservas.web.app) */
 @theme {
-  --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
-  --color-cream: #f7f2eb;
-  --color-sand: #ece3d6;
-  --color-clay: #b4785a;
-  --color-clay-dark: #8f5a40;
-  --color-sage: #8a9a82;
-  --color-ink: #2e2a26;
+  --color-page: #f3f0e8;
+  --color-surface: #faf8f3;
+  --color-raised: #e9e3d8;
+  --color-ink: #494237;
+  --color-muted: #776d60;
+  --color-muted-2: #9a9082;
+  --color-line: rgb(91 78 61 / 0.2);
+  --color-accent: #766a58;
+  --color-accent-strong: #615747;
+  --color-accent-ink: #fbf9f4;
+  --color-sage: #788269;
 }
 
 html {
@@ -17,5 +23,12 @@ html {
 }
 
 body {
-  @apply bg-cream text-ink font-sans antialiased;
+  @apply bg-page text-ink font-sans antialiased;
+  background:
+    radial-gradient(ellipse at 82% 8%, rgb(132 116 94 / 0.11), transparent 34rem),
+    var(--color-page);
+}
+
+@utility eyebrow {
+  @apply text-[0.7rem] font-bold tracking-[0.19em] text-accent uppercase;
 }

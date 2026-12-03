@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "theneststudio"
+  },
+  "targets": {
+    "theneststudio": {
+      "hosting": {
+        "web": ["theneststudio"]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+# develop → entorno de PRUEBAS (canal de vista previa "develop" en Firebase Hosting)
+name: Deploy develop (pruebas)
+
+on:
+  push:
+    branches: [develop]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-develop
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  id-token: write # necesario para Workload Identity Federation (sin claves)
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_DEPLOY_SA }}
+      - name: Deploy to Firebase preview channel "develop"
+        run: npx --yes firebase-tools@15.38.1 hosting:channel:deploy develop --only web --expires 30d --project theneststudio
