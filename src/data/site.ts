@@ -3,6 +3,7 @@
 export const site = {
   name: 'The Nest Studio',
   tagline: 'Pilates máquina & Barre',
+  bookingUrl: 'https://the-nest-reservas.web.app/',
   description:
     'Estudio boutique de Pilates en máquina (Reformer) y Barre. Grupos reducidos, instructoras certificadas y un espacio pensado para que te sientas como en casa.',
   email: 'hola@theneststudio.com', // TODO
@@ -10,7 +11,8 @@ export const site = {
   whatsapp: '34600000000', // TODO: número sin "+" ni espacios
   address: 'Calle Ejemplo 12, 28000 Madrid', // TODO
   mapsUrl: 'https://maps.google.com/?q=The+Nest+Studio', // TODO
-  instagram: 'https://instagram.com/thenest.studio', // TODO
+  instagram: 'https://www.instagram.com/pilates_thenest_studio/',
+  instagramHandle: '@pilates_thenest_studio',
   hours: [
     { days: 'Lunes a viernes', time: '7:00 – 21:30' }, // TODO
     { days: 'Sábados', time: '9:00 – 14:00' }, // TODO
