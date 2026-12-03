@@ -6,16 +6,17 @@ export const site = {
   bookingUrl: 'https://the-nest-reservas.web.app/',
   description:
     'Estudio boutique de Pilates en máquina (Reformer) y Barre. Grupos reducidos, instructoras certificadas y un espacio pensado para que te sientas como en casa.',
-  email: 'hola@theneststudio.com', // TODO
+  email: 'pilates.thenest.info@gmail.com',
   phone: '+34 600 000 000', // TODO
   whatsapp: '34600000000', // TODO: número sin "+" ni espacios
-  address: 'Calle Ejemplo 12, 28000 Madrid', // TODO
-  mapsUrl: 'https://maps.google.com/?q=The+Nest+Studio', // TODO
+  address: 'Calle Juan de la Cierva 37 (Owl Gymnastic), 28936 Móstoles, Madrid',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Calle+Juan+de+la+Cierva+37,+28936+M%C3%B3stoles',
   instagram: 'https://www.instagram.com/pilates_thenest_studio/',
   instagramHandle: '@pilates_thenest_studio',
   hours: [
-    { days: 'Lunes a viernes', time: '7:00 – 21:30' }, // TODO
-    { days: 'Sábados', time: '9:00 – 14:00' }, // TODO
+    // Según los horarios de clases publicados en Instagram
+    { days: 'Lunes a jueves', time: '9:00 – 20:00' },
+    { days: 'Viernes', time: '11:00 – 12:00' },
   ],
 };
 
@@ -24,33 +25,56 @@ export const classes = [
     id: 'reformer',
     name: 'Pilates Reformer',
     level: 'Todos los niveles',
-    duration: '50 min',
-    capacity: 'Máx. 6 personas',
-    text: 'Trabajo de fuerza, control y movilidad en máquina. La resistencia de los muelles se adapta a ti para tonificar en profundidad y cuidar tu espalda.',
+    duration: '60 min',
+    capacity: 'Grupos reducidos',
+    text: 'Entrenamiento sobre máquina conectada a un sistema de muelles y poleas que ofrece resistencia controlada y asistencia en cada movimiento. Todo con bajo impacto, protegiendo tus articulaciones.',
+    benefits: [
+      'Corrige la postura, alinea la columna y elimina tensiones',
+      'Fortalece el core, el suelo pélvico y la zona lumbar',
+      'Mejora la flexibilidad y la movilidad',
+      'Tonifica y estiliza de forma equilibrada',
+    ],
   },
   {
     id: 'barre',
     name: 'Barre',
     level: 'Todos los niveles',
-    duration: '45 min',
-    capacity: 'Máx. 10 personas',
-    text: 'Fusión de ballet, pilates y entrenamiento funcional en la barra. Movimientos pequeños y precisos que esculpen piernas, glúteos y core al ritmo de la música.',
-  },
-  {
-    id: 'privadas',
-    name: 'Sesiones privadas',
-    level: 'Personalizado',
-    duration: '50 min',
-    capacity: '1–2 personas',
-    text: 'Clases individuales o en dúo con un plan adaptado a tus objetivos: iniciación, embarazo y postparto, recuperación de lesiones o rendimiento.',
+    duration: '60 min',
+    capacity: 'Grupos reducidos',
+    text: 'Entrenamiento de bajo impacto pero alta intensidad que fusiona movimientos del ballet clásico, yoga, pilates y entrenamiento funcional. No necesitas experiencia previa.',
+    benefits: [
+      'Esculpe y define piernas, glúteos, abdomen y brazos sin sobrecargar las articulaciones',
+      'Alinea el cuerpo y fortalece el core con la técnica del ballet',
+      'Aumenta la flexibilidad con estiramientos profundos',
+      'Conecta cuerpo y mente',
+    ],
   },
 ];
 
-// TODO: precios provisionales
+// Clase de prueba (según Instagram, gratuita)
+export const trialClass = {
+  name: 'Clase de prueba gratuita',
+  text: '¿Aún no nos conoces? Ven a probar una clase de Reformer o Barre sin compromiso. Te acompañamos desde el primer movimiento.',
+};
+
+// Tarifas mensuales publicadas en Instagram (@pilates_thenest_studio)
 export const pricing = [
-  { name: 'Clase de prueba', price: '15 €', detail: 'Una clase, Reformer o Barre', features: ['Para nuevos clientes', 'Te enseñamos la máquina', 'Sin compromiso'] },
-  { name: 'Bono 4 clases', price: '89 €', detail: 'Al mes', features: ['1 clase por semana', 'Reformer o Barre', 'Reserva online'], featured: true },
-  { name: 'Bono 8 clases', price: '159 €', detail: 'Al mes', features: ['2 clases por semana', 'Reformer o Barre', 'Prioridad en lista de espera'] },
+  {
+    discipline: 'Pilates Reformer',
+    plans: [
+      { name: 'Reformer 4', sessions: 4, price: '65 €' },
+      { name: 'Reformer 8', sessions: 8, price: '109 €', featured: true },
+      { name: 'Reformer 12', sessions: 12, price: '145 €' },
+    ],
+  },
+  {
+    discipline: 'Barre',
+    plans: [
+      { name: 'Barre 4', sessions: 4, price: '55 €' },
+      { name: 'Barre 8', sessions: 8, price: '85 €', featured: true },
+      { name: 'Barre 12', sessions: 12, price: '125 €' },
+    ],
+  },
 ];
 
 // TODO: sustituir por opiniones reales
