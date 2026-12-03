@@ -3,12 +3,12 @@
 export const site = {
   name: 'The Nest Studio',
   tagline: 'Pilates máquina & Barre',
-  bookingUrl: 'https://the-nest-reservas.web.app/',
+  instagramDm: 'https://ig.me/m/pilates_thenest_studio',
   description:
     'Estudio boutique de Pilates en máquina (Reformer) y Barre. Grupos reducidos, instructoras certificadas y un espacio pensado para que te sientas como en casa.',
   email: 'pilates.thenest.info@gmail.com',
-  phone: '+34 600 000 000', // TODO
-  whatsapp: '34600000000', // TODO: número sin "+" ni espacios
+  phone: '+34 624 03 60 69',
+  whatsapp: '34624036069', // número sin "+" ni espacios
   address: 'Calle Juan de la Cierva 37 (Owl Gymnastic), 28936 Móstoles, Madrid',
   mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Calle+Juan+de+la+Cierva+37,+28936+M%C3%B3stoles',
   instagram: 'https://www.instagram.com/pilates_thenest_studio/',

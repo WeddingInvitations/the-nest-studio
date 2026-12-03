@@ -16,7 +16,7 @@ import { pricing, site, trialClass } from '../data/site';
         <p class="mt-1 max-w-2xl text-sm text-accent-ink/80">{trialClass.text}</p>
       </div>
       <a
-        href={site.instagram}
+        href={site.instagramDm}
         target="_blank"
         rel="noopener"
         class="inline-flex min-h-[42px] shrink-0 items-center gap-3 rounded-lg bg-accent-ink px-4 text-[0.83rem] font-bold text-accent-strong transition hover:-translate-y-px"
@@ -41,10 +41,10 @@ import { pricing, site, trialClass } from '../data/site';
               <ul class="mt-8 flex-1 space-y-3 text-sm">
                 <li class="flex gap-2"><span aria-hidden="true">✓</span>{p.sessions} sesiones mensuales</li>
                 <li class="flex gap-2"><span aria-hidden="true">✓</span>Grupos reducidos</li>
-                <li class="flex gap-2"><span aria-hidden="true">✓</span>Reserva online</li>
+                <li class="flex gap-2"><span aria-hidden="true">✓</span>Todos los niveles</li>
               </ul>
               <a
-                href={site.bookingUrl}
+                href={site.instagramDm}
                 target="_blank"
                 rel="noopener"
                 class:list={[
@@ -52,7 +52,7 @@ import { pricing, site, trialClass } from '../data/site';
                   p.featured ? 'bg-accent-ink text-accent-strong' : 'bg-accent text-accent-ink hover:bg-accent-strong',
                 ]}
               >
-                Reservar <span aria-hidden="true">→</span>
+                Lo quiero <span aria-hidden="true">→</span>
               </a>
             </div>
           ))}
