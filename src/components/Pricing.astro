@@ -1,0 +1,31 @@
+---
+import { pricing } from '../data/site';
+---
+
+<section id="tarifas" class="scroll-mt-20 bg-ink py-24 text-cream">
+  <div class="mx-auto max-w-6xl px-5">
+    <div class="text-center">
+      <p class="text-sm font-medium tracking-[0.25em] text-clay uppercase">Tarifas</p>
+      <h2 class="mt-3 font-display text-4xl font-medium md:text-5xl">Encuentra tu ritmo</h2>
+    </div>
+    <div class="mt-14 grid gap-6 md:grid-cols-3">
+      {pricing.map((p) => (
+        <div class:list={['flex flex-col rounded-3xl p-8', p.featured ? 'bg-clay' : 'bg-white/5 ring-1 ring-white/10']}>
+          {p.featured && <span class="mb-4 self-start rounded-full bg-cream px-3 py-1 text-xs font-semibold text-clay-dark">Más popular</span>}
+          <h3 class="font-display text-2xl">{p.name}</h3>
+          <p class="mt-4 font-display text-5xl">{p.price}</p>
+          <p class="mt-1 text-sm text-cream/70">{p.detail}</p>
+          <ul class="mt-8 flex-1 space-y-3 text-sm">
+            {p.features.map((f) => <li class="flex gap-2"><span aria-hidden="true">✓</span>{f}</li>)}
+          </ul>
+          <a
+            href="#contacto"
+            class:list={['mt-8 rounded-full py-3 text-center font-medium transition', p.featured ? 'bg-cream text-clay-dark hover:bg-sand' : 'border border-cream/30 hover:border-cream']}
+          >
+            Reservar
+          </a>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,45 @@
+---
+import { site } from '../data/site';
+const links = [
+  { href: '#clases', label: 'Clases' },
+  { href: '#estudio', label: 'El estudio' },
+  { href: '#tarifas', label: 'Tarifas' },
+  { href: '#contacto', label: 'Contacto' },
+];
+---
+
+<header class="fixed inset-x-0 top-0 z-50 border-b border-ink/5 bg-cream/85 backdrop-blur">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+    <a href="#" class="font-display text-2xl font-semibold tracking-wide">{site.name}</a>
+
+    <ul class="hidden items-center gap-8 text-sm md:flex">
+      {links.map((l) => <li><a href={l.href} class="transition hover:text-clay">{l.label}</a></li>)}
+      <li>
+        <a href="#contacto" class="rounded-full bg-clay px-5 py-2.5 font-medium text-cream transition hover:bg-clay-dark">
+          Reserva tu clase
+        </a>
+      </li>
+    </ul>
+
+    <button id="menu-btn" class="md:hidden" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+      <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+  </nav>
+
+  <ul id="mobile-menu" class="hidden flex-col gap-4 border-t border-ink/5 px-5 py-6 text-lg md:hidden">
+    {links.map((l) => <li><a href={l.href} class="block">{l.label}</a></li>)}
+    <li><a href="#contacto" class="mt-2 inline-block rounded-full bg-clay px-6 py-3 text-cream">Reserva tu clase</a></li>
+  </ul>
+</header>
+
+<script>
+  const btn = document.getElementById('menu-btn')!;
+  const menu = document.getElementById('mobile-menu')!;
+  const toggle = (open: boolean) => {
+    menu.classList.toggle('hidden', !open);
+    menu.classList.toggle('flex', open);
+    btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', () => toggle(menu.classList.contains('hidden')));
+  menu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => toggle(false)));
+</script>

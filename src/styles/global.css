@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #f7f2eb;
+  --color-sand: #ece3d6;
+  --color-clay: #b4785a;
+  --color-clay-dark: #8f5a40;
+  --color-sage: #8a9a82;
+  --color-ink: #2e2a26;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-ink font-sans antialiased;
+}

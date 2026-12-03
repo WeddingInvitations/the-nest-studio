@@ -1,0 +1,17 @@
+---
+import { testimonials } from '../data/site';
+---
+
+<section class="py-24">
+  <div class="mx-auto max-w-6xl px-5">
+    <h2 class="text-center font-display text-4xl font-medium md:text-5xl">Lo que dicen de nosotros</h2>
+    <div class="mt-14 grid gap-6 md:grid-cols-3">
+      {testimonials.map((t) => (
+        <figure class="rounded-3xl bg-white/60 p-8 ring-1 ring-ink/5">
+          <blockquote class="font-display text-xl leading-snug italic">“{t.text}”</blockquote>
+          <figcaption class="mt-6 text-sm font-medium text-clay">{t.name}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>

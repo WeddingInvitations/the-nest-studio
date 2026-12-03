@@ -1,0 +1,34 @@
+---
+const values = [
+  { title: 'Grupos reducidos', text: 'Máximo 6 personas en Reformer para que cada clase sea casi personal.' },
+  { title: 'Instructoras certificadas', text: 'Formación continua y atención a la técnica en cada movimiento.' },
+  { title: 'Un espacio para ti', text: 'Luz natural, materiales cálidos y calma desde que cruzas la puerta.' },
+  { title: 'Reserva fácil', text: 'Elige tu horario, reserva y cancela en segundos.' },
+];
+---
+
+<section id="estudio" class="scroll-mt-20 py-24">
+  <div class="mx-auto grid max-w-6xl items-center gap-14 px-5 md:grid-cols-2">
+    <!-- TODO: sustituir por fotos reales -->
+    <div class="grid grid-cols-2 gap-4">
+      <div class="aspect-[3/4] rounded-3xl bg-sand"></div>
+      <div class="mt-12 aspect-[3/4] rounded-3xl bg-sage/40"></div>
+    </div>
+    <div>
+      <p class="text-sm font-medium tracking-[0.25em] text-clay uppercase">El estudio</p>
+      <h2 class="mt-3 font-display text-4xl font-medium md:text-5xl">Un nido donde cuidarte</h2>
+      <p class="mt-6 text-lg leading-relaxed text-ink/70">
+        The Nest nace de la idea de crear un refugio: un lugar cercano donde entrenar con calma, sin prisas y con
+        alguien que te conoce por tu nombre.
+      </p>
+      <dl class="mt-10 grid gap-8 sm:grid-cols-2">
+        {values.map((v) => (
+          <div>
+            <dt class="font-display text-xl font-semibold">{v.title}</dt>
+            <dd class="mt-1 text-sm leading-relaxed text-ink/70">{v.text}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </div>
+</section>

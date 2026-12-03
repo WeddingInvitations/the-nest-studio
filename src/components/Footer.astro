@@ -1,0 +1,12 @@
+---
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+
+<footer class="bg-ink py-10 text-sm text-cream/60">
+  <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 md:flex-row">
+    <p class="font-display text-xl text-cream">{site.name}</p>
+    <a href={site.instagram} target="_blank" rel="noopener" class="hover:text-cream">Instagram</a>
+    <p>© {year} {site.name}. Todos los derechos reservados.</p>
+  </div>
+</footer>
