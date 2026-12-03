@@ -32,4 +32,4 @@ jobs:
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           service_account: ${{ vars.GCP_DEPLOY_SA }}
       - name: Deploy to Firebase Hosting (live)
-        run: npx --yes firebase-tools@14 deploy --only hosting:web --project theneststudio --non-interactive
+        run: npx --yes firebase-tools@15.38.1 deploy --only hosting:web --project theneststudio --non-interactive
