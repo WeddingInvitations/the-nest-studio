@@ -30,4 +30,4 @@ jobs:
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           service_account: ${{ vars.GCP_DEPLOY_SA }}
       - name: Deploy to Firebase preview channel "develop"
-        run: npx --yes firebase-tools@15.38.1 hosting:channel:deploy develop --only web --expires 30d --project theneststudio --debug
+        run: npx --yes firebase-tools@15.38.1 hosting:channel:deploy develop --only web --expires 30d --project theneststudio
