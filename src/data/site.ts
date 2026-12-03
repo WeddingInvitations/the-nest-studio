@@ -51,9 +51,9 @@ export const classes = [
   },
 ];
 
-// Clase de prueba (según Instagram, gratuita)
+// Clase de prueba
 export const trialClass = {
-  name: 'Clase de prueba gratuita',
+  name: 'Clase de prueba · 10 €',
   text: '¿Aún no nos conoces? Ven a probar una clase de Reformer o Barre sin compromiso. Te acompañamos desde el primer movimiento.',
 };
 
