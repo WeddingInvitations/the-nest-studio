@@ -6,16 +6,17 @@ export const site = {
   bookingUrl: 'https://the-nest-reservas.web.app/',
   description:
     'Estudio boutique de Pilates en máquina (Reformer) y Barre. Grupos reducidos, instructoras certificadas y un espacio pensado para que te sientas como en casa.',
-  email: 'hola@theneststudio.com', // TODO
+  email: 'pilates.thenest.info@gmail.com',
   phone: '+34 600 000 000', // TODO
   whatsapp: '34600000000', // TODO: número sin "+" ni espacios
-  address: 'Calle Ejemplo 12, 28000 Madrid', // TODO
-  mapsUrl: 'https://maps.google.com/?q=The+Nest+Studio', // TODO
+  address: 'Calle Juan de la Cierva 37 (Owl Gymnastic), 28936 Móstoles, Madrid',
+  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=Calle+Juan+de+la+Cierva+37,+28936+M%C3%B3stoles',
   instagram: 'https://www.instagram.com/pilates_thenest_studio/',
   instagramHandle: '@pilates_thenest_studio',
   hours: [
-    { days: 'Lunes a viernes', time: '7:00 – 21:30' }, // TODO
-    { days: 'Sábados', time: '9:00 – 14:00' }, // TODO
+    // Según los horarios de clases publicados en Instagram
+    { days: 'Lunes a jueves', time: '9:00 – 20:00' },
+    { days: 'Viernes', time: '11:00 – 12:00' },
   ],
 };
 
